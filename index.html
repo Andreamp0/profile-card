@@ -1,102 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-      @import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
 
-      #base {
-        width: auto;
-        max-width: 500px;
-        height: auto;
-        margin-left: auto;
-        margin-right: auto;
-        background-color: #EBD0F7;
-        border: 2px solid #B57FCC;
-        border-radius: 10px;
-        padding: 20px;
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+
+    #base {
+      width: auto;
+      max-width: 500px;
+      height: auto;
+      margin-left: auto;
+      margin-right: auto;
+      background-color: #EBD0F7;
+      border: 2px solid #B57FCC;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    #intro {
+      display: flex;
+    }
+
+
+    #pfpc {
+      width: 300px;
+      max-width: 40%;
+
+      height: auto;
+
+    }
+
+
+    #pfp {
+      border-radius: 10%;
+      width: 100%;
+
+    }
+
+    h1 {
+      margin: 0
+    }
+
+    p {
+      margin: 0
+    }
+
+    .name {
+      color: #541273;
+      font-family: 'Bitcount Grid Double';
+      font-weight: normal;
+      text-shadow: 0 0 10px purple;
+      font-size: 40px;
+    }
+
+    #name-phone {
+      display: none;
+    }
+
+    #desc {
+      margin-top: 10px;
+      font-size: 15px;
+      color: #84529B;
+      max-width: 85%;
+      font-family: serif;
+    }
+
+    .hl {
+      color: #541273;
+      text-shadow: 0 0 5px #541273;
+    }
+
+    hr {
+      border: 1px solid #B57FCC;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+
+    #contact {
+      font-style: normal;
+      color: #84529B;
+      font-family: serif;
+      font-size: 14px;
+    }
+
+    #email:link {
+      color: #541273;
+    }
+
+    @media (max-width: 436px) {
+      #intro {
+        flex-direction: column-reverse;
       }
 
-      #intro {
+      #pfpc {
         display: flex;
+        justify-content: center;
+        max-width: 100%;
+        margin: 10px auto;
       }
 
       #pfp {
-        border-radius: 10%;
-        width: 150px;
-        max-width: 40%;
-        height: auto;
-
+        margin: 10px
       }
 
-      h1 {
-        margin: 0
+      #name-phone {
+        display: block;
+        width: 100%;
+        text-align: center;
       }
 
-      p {
-        margin: 0
+      #name-normal {
+        display: none;
       }
+    }
+  </style>
+</head>
 
-      #name {
-        color: #541273;
-        font-family: 'Bitcount Grid Double';
-        font-weight: normal;
-        text-shadow: 0 0 10px purple; 
-        font-size: 40px;
-      }
-
-      #desc {
-        margin-top: 10px;
-        font-size: 15px;
-        color: #84529B;
-        max-width: 85%;
-        font-family: serif;
-      }
-
-      .hl {
-        color: #541273;
-        text-shadow: 0 0 5px #541273;
-      }
-
-      hr {
-        border: 1px solid #B57FCC;
-        margin-top: 20px;
-        margin-bottom: 20px;
-      }
-
-      #contact {
-        font-style: normal;
-        color: #84529B;
-        font-family: serif;
-        font-size: 14px;
-      }
-
-      #email:link {
-        color: #541273;
-      }
-
-    </style>
-  </head>
-  <body>
-    <div id="base">
-      <section>
-        <div id="intro">
-          <div>
-            <h1 id="name">Andraee</h1>
-            <p id="desc">Hello! I'm Andraee. I'm a 1x yo student from Italy. My dream job is to be a <span class="hl">Microbiologist</span>, even though I'm currently most interested in <span class="hl">programming</span>.</p>
-          </div>
-          <img id="pfp" src="image.png">
-          
+<body>
+  <div id="base">
+    <section>
+      <div id="intro">
         <div>
-      </section>
-      <hr>
-      <footer>
-        <address>
-          <p id="contact">You can email me at: <a id="email" href="mailto:andreacode6@proton.me">andreacode6@proton.me</a></p>
-        </address>
-      </footer>
-    </div>
-    <img src="http://canarytokens.com/about/terms/taf1i7vipcwy6jbm64oi86k1h/post.jsp">
-  </body>
+          <h1 class="name" id="name-normal">Andraee</h1>
+          <p id="desc">Hello! I'm Andraee. I'm a 1x yo student from Italy. My dream job is to be a <span
+              class="hl">Microbiologist</span>, even though I'm currently most interested in <span
+              class="hl">programming</span>.</p>
+        </div>
+        <div id="pfpc">
+          <img id="pfp" src="image.png">
+        </div>
+        <h1 class="name" id="name-phone">Andraee</h1>
+      </div>
+    </section>
+    <hr>
+    <footer>
+      <address>
+        <p id="contact">You can email me at: <a id="email" href="mailto:andreacode6@proton.me">andreacode6@proton.me</a>
+        </p>
+      </address>
+    </footer>
+  </div>
+  <img src="http://canarytokens.com/about/terms/taf1i7vipcwy6jbm64oi86k1h/post.jsp">
+</body>
+
 </html>
